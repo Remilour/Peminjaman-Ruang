@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Peminjaman Ruang Kampus</title>
+</head>
+<body>
+  <h1>Login Sistem Peminjaman Ruang</h1>
+  <form id="formLogin">
+    <label>NIM</label>
+    <input type="text" id="nim" placeholder="Masukkan NIM">
+    <br><br>
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Masukkan password">
+    <br><br>
+    <button type="button" onclick="login()">Masuk</button>
+  </form>
+  <p id="pesan"></p>
+
+  <script>
+    function login() {
+      var nim = document.getElementById("nim").value;
+      var password = document.getElementById("password").value;
+      var pesan = document.getElementById("pesan");
+
+      if (nim === "" || password === "") {
+        pesan.textContent = "NIM dan password wajib diisi.";
+      } else {
+        pesan.textContent = "Login berhasil (simulasi). Selamat datang, " + nim + ".";
+      }
+    }
+  </script>
+</body>
+</html>
